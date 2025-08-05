@@ -1,0 +1,502 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Epilogue:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Epilogue:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Epilogue:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container {
+    width: 1171px;
+    margin: 0 auto;
+}
+body{
+    background-color: #000;
+}
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 64px;
+}
+.navbar .right a{
+    color: #fff;
+    font-family: Work Sans;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 28px;
+    text-decoration: none;
+    margin: 20px;
+}
+.navbar .right span{
+    color: #F50103;
+    text-decoration: underline;
+}
+.navbar button{
+    width: 102px;
+    height: 42px;
+    background-color: #F50103;
+    border: 1px solid #F50103;
+    border-radius: 5px;
+    color: #fff;
+    font-family: Work Sans;
+    cursor: pointer;
+    transition: .4s;
+    
+}
+.navbar button:hover{
+    background-color: transparent;
+    color: #F50103;
+}
+/* ------------------------------------- */
+/* ------------------------------------- */
+/* ------------------------------------- */
+/* ------------------------------------- */
+.one {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.one .left{
+    width: 664px;
+    height: 544px;
+}
+.one .left h1{
+    color: #fff;
+    font-family: Lato;
+    font-size: 74px;
+    font-weight: 800;
+    line-height: 140%;
+}
+.one .left span{
+    color: #F50103;
+}
+.one .left p{
+    color: #fff;
+    font-family: Lato;
+    font-size: 22px;
+    line-height: 160%;
+    margin-top: 31px;
+    margin-bottom: 31px;
+}
+.one .left button{
+    width: 270px;
+    height: 94px;
+    background-color: #F50103;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    font-family: Lato;
+    font-size: 34px;
+    font-weight: 800;
+    line-height: 160%;
+    cursor: pointer;
+    transition: .4s;
+}
+.one button:hover{
+    background-color: transparent;
+    color: #F50103;
+}
+.one .right img{
+    width: 661px;
+    height: 867px;
+}
+/* ------------------------- */
+/* ------------------------- */
+/* ------------------------- */
+/* ------------------------- */
+.two {
+    background-color: #F50103;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    column-gap: 126px;
+    height: 189px;
+}
+.two h1{
+    color: #fff;
+    font-family: Lato;
+    font-size: 40px;
+    font-weight: 800;
+    line-height: 140%;
+}
+/* ----------------------- */
+/* ----------------------- */
+/* ----------------------- */
+/* ----------------------- */
+.three {
+    padding-top: 144px;
+}
+.three .top{
+    text-align: center;
+}
+.three .top h2{
+    color: #F50103;
+    font-family: Work Sans;
+    font-size: 30px;
+    font-weight: 600;
+    line-height: 28px;
+    margin-bottom: 31px;
+}
+.three .top h1{
+    color: #fff;
+    font-family: Lato;
+    font-size: 56px;
+    font-weight: 700;
+    line-height: 56px;
+}
+.three .bottom{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 85px;
+}
+.three .bottom .card{
+    width: 370px;
+    height: 330px;
+    background-color: #181818;
+    padding-top: 48px;
+    padding-bottom: 48px;
+    padding-left: 40px;
+}
+.three .bottom .card h1{
+    color: #fff;
+    font-family: Cormorant;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 46px;
+    margin-bottom: 12px;
+    margin-top: 24px;
+}
+.three .bottom .card p{
+    color: #fff;
+    font-family: Work Sans;
+    font-size: 18px;
+    line-height: 28px;
+}
+/* -------------------------- */
+/* -------------------------- */
+/* -------------------------- */
+/* -------------------------- */
+.four{
+    margin-top: 144px;
+    padding: 100px 0;
+    background-color: #181818;
+}
+.four .section{
+    padding-left: 53px;
+    padding-right: 53px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    column-gap: 120px;
+}
+.four .section .left{
+    width: 515px;
+
+}
+.four .card{
+    border-top: 2px solid #fff;
+    margin-bottom: 59px;
+    position: relative;
+}
+.four .card h2{
+    color: #0F0D1C;
+    font-family: Work Sans;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 32px;
+}
+.four .card span{
+    color: #fff;
+}
+.four .card h2{
+    position: absolute;
+    top: -20px;
+    left: -50px;
+}
+.four .card .icon{
+    position: absolute;
+    top: -20px;
+    right: -78px;
+}
+.four .card h1{
+    color: #fff;
+    font-family: Work Sans;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 42px;
+    margin-top: 44px;
+}
+.four .card .all{
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    column-gap: 26px;
+    margin-top: 18px;
+}
+.four .card .all a{
+    color: #5A5A5A;
+    font-family: Work Sans;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 28px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    column-gap: 12px;
+}
+.four .card .all span{
+    color: #F4F4F4;
+}
+.four .right{
+    width: 462px;
+    height: 358px;
+}
+.four .right h1{
+    color: #fff;
+    font-family: Lato;
+    font-size: 56px;
+    font-weight: 700;
+    line-height: 71px;
+}
+.four .right p{
+    color: #ECECEC;
+    font-family: Work Sans;
+    font-size: 18px;
+    line-height: 180%;
+}
+.four .right button{
+    background-color: #F55529;
+    border: none;
+    width: 197px;
+    height: 56px;
+    color: #fff;
+    font-family: Work Sans;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 24px;
+    letter-spacing: 2px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    column-gap: 10px;
+}
+.four .right button:hover{
+    background-color: transparent;
+    color: #F55529;
+    border: 1px solid #F55529;
+}
+/* ------------------------------------- */
+/* ------------------------------------- */
+/* ------------------------------------- */
+/* ------------------------------------- */
+.five .top{
+    text-align: center;
+    width: 547px;
+    margin: 0 auto;
+}
+.five .top h1{
+    color: #fff;
+    font-family: Lato;
+    font-size: 56px;
+    font-weight: 700;
+    line-height: 71px;
+    margin-top: 144px;
+    margin-bottom: 36px;
+}
+
+.five .top p{
+    color: #fff;
+    font-family: Work Sans;
+    font-size: 18px;
+    line-height: 180%;
+    margin-bottom: 67px;
+}
+.five .bottom button{
+    background-color: #F54C1E;
+    border: 1px solid #F54C1E;
+    width: 146px;
+    height: 56px;
+    color: #fff;
+    font-family: Work Sans;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 24px;
+    margin-top: 67px;
+    margin-left: 500px;
+}
+.five .bottom button:hover{
+    background-color: transparent;
+    color: #F54C1E;
+}
+/* ------------------------------------- */
+/* ------------------------------------- */
+/* ------------------------------------- */
+/* ------------------------------------- */
+.six .top{
+    width: 522px;
+    margin: 0 auto;
+    text-align: center;
+}
+.six .top h1{
+    color: #fff;
+    font-family: Lato;
+    font-size: 56px;
+    font-weight: 700;
+    line-height: 71px;
+    margin-top: 183px;
+    margin-bottom: 8px;
+}
+.six .top p{
+    color: #EBEBEB;
+    font-family: Work Sans;
+    font-size: 18px;
+    line-height: 180%;
+    width: 482px;
+    margin-bottom: 53px;
+}
+.six .bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.six .bottom .card .cardin1{
+    background-color: #1D2027;
+    padding-top: 23px;
+    padding-bottom: 33px;
+    padding-left: 38px;
+    padding-right: 50px;
+    border-radius: 6px;
+}
+.six .bottom .card .cardin2{
+    margin-top: 40px;
+    display: flex;
+    align-items: center;
+    column-gap: 20px;
+}
+.six .bottom .card .cardin2 h1{
+    color: #fff;
+    font-size: 20px;
+}
+.six .bottom .card .cardin2 p{
+    color: #C9CACD;
+    font-family: Inter;
+    font-size: 14px;
+    line-height: 100%;
+}
+.six .bottom .card{
+    width: 570px;
+    height: 276px;
+}
+.six .bottom .card p{
+    color: #fff;
+    font-family: Inter;
+    line-height: 28px;
+}
+.six .bottom .card .cardin1 .icon1{
+    margin-top: -20px;
+    margin-left: -20px;
+}
+.six .bottom .card .cardin1 .icon2{
+    margin-left: 500px;
+    margin-bottom: -20px;    
+}
+/* ------------------------------------- */
+/* ------------------------------------- */
+/* ------------------------------------- */
+/* ------------------------------------- */
+.seven {
+    background-color: #1D2027;
+    height: 237px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    column-gap: 129px;
+    margin-top: 135px;
+}
+.seven .left{
+    width: 391px;
+    height: 101px;
+}
+.seven .left h1{
+    color: #fff;
+    font-family: Lato;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 100%;
+}
+.seven .left p{
+    color: #F1F1F1;
+    font-family: Open Sans;
+    font-size: 18px;
+    font-weight: 300;
+    line-height: 30px;
+}
+.seven .right img{
+    column-gap: 129;
+}
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+.eight {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    column-gap: 71px;
+}
+.eight .card{
+    margin-top: 99px;
+    margin-bottom: 148px;
+}
+.eight .card p{
+    color: #FEFEFE;
+    font-family: Open Sans;
+    font-size: 18px;
+    font-weight: 300;
+    line-height: 30px;
+    margin-top: 21px;
+}
+.eight .card h1{
+    color: #fff;
+    font-family: Open Sans;
+    font-size: 24px;
+    font-weight: 300;
+    line-height: 30px;
+
+}
+.eight .card h2{
+    color: #fff;
+    font-family: Open Sans;
+    font-size: 24px;
+    font-weight: 300;
+    line-height: 30px;
+}
+.eight .card input{
+    margin-top: 36px;
+    padding-top: 15px;
+    padding-bottom: 16px;
+    padding-left: 23px;
+    background-color: transparent;
+    width: 343px;
+    height: 61px;
+    border: 1px solid #E2E2E2;
+    color: #fff;
+    font-family: Open Sans;
+    font-size: 22px;
+    font-weight: 300;
+    line-height: 30px;
+}
+.eight .card1{
+    width: 371px;
+}
+.eight .card2{
+    width: 343px;
+}
+.eight .card3{
+    width: 196px;
+}
